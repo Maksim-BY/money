@@ -1,0 +1,25 @@
+:root {
+    --white: #ffffff;
+}
+
+body {
+    color: var(--white);
+    padding: 20px 4px;
+    font-size: 14px;
+    font-family: Tahoma, Arial, sans-serif;
+    background-image: url(../images/fon-dark.png);
+    background-attachment: fixed;
+}
+
+.money {
+    max-width: 450px;
+    margin: 0 auto;
+    border: 1px solid #797979;
+    border-radius: 6px;
+}
+
+.money__title {
+    text-align: center;
+    font-weight: 900;
+    text-transform: uppercase;
+}
