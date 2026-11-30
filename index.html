@@ -4,6 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images/favicon.png" type="image/png">
     <link rel="stylesheet" href="css/reset.css">
     <link rel="stylesheet" href="css/style.css">
     <title>Обзорчик монет</title>
@@ -11,6 +12,61 @@
 
 <body>
     <section class="money">
+        <button class="money__btn">Меню</button>
+        <details class="accordion">
+            <summary style="color: #0d0124; opacity: 0.4;">Ссылки на биржи</summary>
+            <div class="accordion-content">
+                <div>
+                    <ul class="center">
+                        <li style="margin: 0 auto;">
+                            <a class="btn" href="https://www.bybit.com/ru-RU/user/assets/home/overview"
+                                target="_blank">Баланс Bybit</a>
+                        </li>
+                        <li style="margin: 0 auto;">
+                            <a class="btn" href="https://www.bybit.com/ru-RU/earn/liquidity-mining/?homeRef=1"
+                                target="_blank">Earn</a>
+                        </li>
+                        <li style="margin: 0 auto;">
+                            <a class="btn" href="https://www.bybit.com/ru-RU/trade/usdt/BTCUSDT" target="_blank">Фьюч на BTC</a>
+                        </li>
+                        <li style="margin: 0 auto;">
+                            <a class="btn" href="https://www.bybit.com/ru-RU/trade/usdt/ETHUSDT" target="_blank">Фьюч на ETH</a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <ul class="center">
+                        <li style="margin: 0 auto;">
+                            <a class="btn" href="https://dzengi.com/trading/platform/trade" target="_blank">Биржа Dzengi</a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <ul class="center">
+                        <li style="margin: 0 auto;">
+                            <a class="btn" href="https://margin.utex.io/stocks-usdt/dashboard" target="_blank">Баланс Utex</a>
+                        </li>
+                        <li style="margin: 0 auto;">
+                            <a class="btn" href="https://margin.utex.io/stocks-usdt/exchange-pro/SPXL-USDT" target="_blank">Биржа Utex</a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <ul class="center">
+                        <li style="margin: 0 auto;">
+                            <a class="btn" href="https://ru.tradingview.com/chart/qsLeo8h4/" target="_blank">Tradingwiev</a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <ul class="center">
+                        <li style="margin: 0 auto;">
+                            <a class="btn" href="https://www.profinance.ru/charts/usdrub/lc98" target="_blank">RUR/USD</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </details>
         <h1 class="money__title">Обзорчик монет</h1>
 
         <script type="module" src="https://widgets.tradingview-widget.com/w/ru/tv-advanced-chart.js"></script>
@@ -43,6 +99,7 @@
         <tv-advanced-chart symbol="TVC:GOLD" interval="30" hide-volume hide-top-toolbar
             style="max-width: 450px; height: 200px"></tv-advanced-chart>
     </section>
+    <script src="js/script.js"></script>
 </body>
 
 </html>
