@@ -29,13 +29,13 @@ body {
     font-size: 12px;
     font-weight: 900;
     width: 120px;
-    border: 1px solid #9c9c9c;
+    border: 1px solid #c7c7c7;
     border-radius: 6px;
     background-color: var(--white);
 }
 
 .btn:hover {
-    box-shadow: 0 0 4px 1px #ff902d;
+    box-shadow: 0 0 4px 1px #7db3bc;
 }
 
 .money {
