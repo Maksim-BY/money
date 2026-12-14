@@ -126,3 +126,10 @@ body {
     color: var(--white);
     line-height: 1.3;
 }
+
+
+@media (max-width: 400px) {
+    .accordion {
+        display: none;
+    }
+}
