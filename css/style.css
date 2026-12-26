@@ -78,6 +78,8 @@ body {
     width: 900px;
     border-radius: 6px;
     margin-bottom: 12px;
+    opacity: 0;
+    visibility: hidden;
     z-index: 1;
     background: linear-gradient(170deg, #fffeb6, #aaefff);
     transition: opacity 0.2s ease;
